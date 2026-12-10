@@ -1,8 +1,8 @@
-FROM nginx:1.31.11
+FROM nginx:1.30.9
 
 LABEL maintainer="httpsok.com" \
       description="Nginx with HTTPSOK integration" \
-      version="1.31.11"
+      version="1.30.9"
 
 ENV HTTPSOK_TOKEN=""
 
